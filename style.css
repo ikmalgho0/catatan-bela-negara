@@ -1,0 +1,107 @@
+:root{--accent:#A50E26;--ink:#1A1A1A;--muted:#5A5148;--rule:#E5DCCB;--page:#FBF7F0;--soft:#F3EBDC;--band:#A50E26;--bandfg:#fff;--bandsub:#FFD9DD;--fh:'Plus Jakarta Sans',Arial,sans-serif;--fb:'Plus Jakarta Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--fb);font-weight:500;font-size:18px;line-height:1.75}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.band a:focus-visible{outline-color:var(--bandfg)}
+.band{position:relative;overflow:hidden;background:var(--band);color:var(--bandfg);padding:28px 24px 72px}
+.in{position:relative;max-width:720px;margin:0 auto}
+.site{font-family:var(--fh);font-weight:700;font-size:18px;text-decoration:none}
+a.site:hover{text-decoration:underline}
+h1,h2,h3{font-family:var(--fh)}
+h1{font-weight:800;font-size:clamp(2.3rem,7vw,3.8rem);line-height:1.05;margin:64px 0 20px}
+.by{margin:0;font-size:16px;line-height:1.5;color:var(--bandsub)}
+main{max-width:720px;margin:0 auto;padding:48px 24px 80px}
+h2{font-weight:800;font-size:1.6rem;line-height:1.2;margin:2.2em 0 .5em}
+h3{font-weight:700;font-size:1.2rem;line-height:1.3;margin:1.8em 0 .4em}
+p{margin:0 0 1.2em}
+.lede{font-size:1.2rem;line-height:1.6}
+ul,ol{padding-left:1.3em;margin:0 0 1.2em}
+li{margin:.55em 0;padding-left:.2em}
+.ringkas{border-top:4px solid var(--accent);background:var(--soft);padding:20px 24px 8px;margin:0 0 2em}
+.ringkas h2,.toc h2,.sumber h2,.lain h2{font-size:1.1rem;margin:0 0 .5em}
+.toc{margin:0 0 2.4em;font-size:17px;line-height:1.5}
+.toc ol{margin:0;padding-left:1.4em}
+.toc li{margin:.35em 0}
+.tabel{overflow-x:auto;margin:0 0 1.4em}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px;line-height:1.5}
+th,td{border:1px solid var(--rule);padding:10px 12px;text-align:left;vertical-align:top}
+thead th{background:var(--soft);font-family:var(--fh);font-weight:700}
+tbody th{font-weight:700}
+.sumber{border-top:1px solid var(--rule);margin-top:3em;padding-top:1.4em;font-size:16px;line-height:1.6;color:var(--muted)}
+.sumber h2{color:var(--ink)}
+.lain{margin-top:3em}
+.lain ul{list-style:none;padding:0;margin:0}
+.lain li{margin:.4em 0;padding:0}
+.daftar{list-style:none;margin:0;padding:0}
+.daftar li{margin:0;padding:0;border-bottom:1px solid var(--rule)}
+.daftar a{display:block;padding:28px 0;text-decoration:none}
+.daftar .t{display:block;font-size:1.7rem;line-height:1.2}
+.daftar .d{display:block;margin-top:8px;color:var(--muted);font-size:17px;line-height:1.55}
+.daftar a:hover .t{text-decoration:underline}
+.intro{font-size:1.2rem;line-height:1.6;margin:0;max-width:34em}
+footer{border-top:1px solid var(--rule);padding:28px 24px 48px;color:var(--muted);font-size:15px;line-height:1.6}
+footer .in{max-width:720px}
+@media (max-width:520px){body{font-size:17px}.band{padding-bottom:56px}h1{margin-top:48px}}
+
+/* Tema 1: Bela Negara (merah, krem) */
+.t1 h1::before{content:"";display:block;width:160px;height:14px;background:#fff;margin-bottom:32px}
+
+/* Tema 2: Hoaks (poster merah, hitam) */
+.t2{--accent:#C41E17;--ink:#141414;--muted:#4C4C4C;--rule:#141414;--page:#F4F1EA;--soft:#EAE5D8;--band:#C41E17;--bandfg:#F4F1EA;--bandsub:#F4F1EA;--fh:'Anton',Impact,sans-serif;--fb:'Work Sans',Arial,sans-serif}
+.t2 h1,.t2 h2,.t2 h3{font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+.t2 h1{font-size:clamp(3rem,14vw,6.5rem)}
+.t2 h2{font-size:2.1rem;border-top:3px solid #141414;padding-top:.35em}
+.t2 h3{font-size:1.5rem}
+.t2 .ringkas h2,.t2 .toc h2,.t2 .sumber h2,.t2 .lain h2{font-size:1.3rem;border:0;padding:0}
+.t2 .stk{display:inline-block;margin-top:56px;background:#141414;color:#F4F1EA;padding:12px 22px;font-family:'Work Sans',Arial,sans-serif;font-weight:700;font-size:18px;transform:rotate(-3deg)}
+.t2 h1{margin-top:28px}
+.t2 thead th{background:#141414;color:#F4F1EA;font-weight:400;letter-spacing:.02em}
+.t2 .daftar .t,.t2 .site{font-weight:400}
+
+/* Tema 3: Pancasila (catatan kuliah) */
+.t3{--accent:#C1272D;--ink:#1F2A44;--muted:#4A5670;--rule:#C9D6E2;--page:#EEF3F7;--soft:#FFFFFF;--band:#1F2A44;--bandfg:#F7F5EE;--bandsub:#FFE066;--fh:'Permanent Marker',cursive;--fb:'Work Sans',Arial,sans-serif}
+.t3 .band{background-image:linear-gradient(#2B3858 2px,transparent 2px),linear-gradient(90deg,#2B3858 2px,transparent 2px);background-size:54px 54px}
+.t3 .band::after{content:"";position:absolute;top:36px;right:8%;width:200px;height:54px;background:rgba(255,224,102,.85);transform:rotate(4deg)}
+.t3 .site{font-family:'Caveat',cursive;font-weight:600;font-size:30px;color:#FFE066}
+.t3 h1,.t3 h2,.t3 h3{font-weight:400;line-height:1.15}
+.t3 h1{font-size:clamp(2.2rem,8vw,4rem)}
+.t3 h1 mark{background:#FFE066;color:#1F2A44;padding:0 .2em}
+.t3 h2{font-size:1.7rem}
+.t3 h3{font-size:1.2rem;color:#C1272D}
+.t3 main{background-image:linear-gradient(#DDE7F0 2px,transparent 2px),linear-gradient(90deg,#DDE7F0 2px,transparent 2px);background-size:54px 54px;max-width:none;padding-left:max(24px,calc(50% - 360px));padding-right:max(24px,calc(50% - 360px))}
+.t3 .ringkas{border:3px dashed #C9D6E2;border-top:4px solid #C1272D}
+.t3 .daftar .t{font-size:1.5rem}
+
+/* Tema 4: Budaya (riso biru, oranye) */
+.t4{--accent:#2B50AA;--ink:#111;--muted:#444;--rule:#D9D9D4;--page:#F5F5F2;--soft:#fff;--band:#2B50AA;--bandfg:#fff;--bandsub:#fff;--fh:'Bowlby One',Impact,sans-serif;--fb:'Work Sans',Arial,sans-serif}
+.t4 .band::before{content:"";position:absolute;right:-60px;bottom:-60px;width:340px;height:340px;background-image:radial-gradient(#fff 3px,transparent 3.5px);background-size:20px 20px;opacity:.4}
+.t4 h1,.t4 h2,.t4 h3{font-weight:400;text-transform:uppercase;line-height:1.12}
+.t4 h1{font-size:clamp(1.9rem,7.5vw,3.4rem);text-shadow:5px 5px 0 #FF6B35}
+.t4 h2{font-size:1.5rem;color:#2B50AA;text-shadow:3px 3px 0 #FF6B35}
+.t4 h3{font-size:1.05rem;color:#2B50AA}
+.t4 .ringkas{border-top-color:#FF6B35}
+.t4 .ringkas h2,.t4 .toc h2,.t4 .sumber h2,.t4 .lain h2{font-size:1.05rem;text-shadow:none;color:#111}
+.t4 thead th{background:#FF6B35;color:#111;font-size:15px}
+.t4 .site{font-family:'Work Sans',Arial,sans-serif;font-weight:700}
+.t4 .daftar .t{font-size:1.4rem}
+
+/* Tema 5: Gotong Royong (koran lawas) */
+.t5{--accent:#B3261E;--ink:#1B1B1B;--muted:#4D4A44;--rule:#1B1B1B;--page:#ECE8DF;--soft:#E2DDD0;--band:#ECE8DF;--bandfg:#1B1B1B;--bandsub:#4D4A44;--fh:'Old Standard TT',Georgia,serif;--fb:'Old Standard TT',Georgia,serif}
+.t5{font-weight:400;font-size:20px;line-height:1.7}
+.t5 .band{padding-top:36px;padding-bottom:56px}
+.t5 .site{display:block;text-align:center;border-top:10px double #1B1B1B;border-bottom:3px solid #1B1B1B;padding:14px 0;font-size:clamp(1.4rem,5.6vw,2.4rem);letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.t5 .stp{display:inline-block;margin-top:40px;border:5px solid #B3261E;color:#B3261E;font-family:'Old Standard TT',Georgia,serif;font-weight:700;font-size:20px;letter-spacing:.12em;text-transform:uppercase;padding:6px 18px;transform:rotate(-4deg)}
+.t5 h1{font-weight:700;font-size:clamp(2.3rem,8vw,4.2rem);margin-top:24px}
+.t5 h2,.t5 h3{font-weight:700}
+.t5 .band{border-bottom:3px solid #1B1B1B}
+.t5 thead th{border-color:#1B1B1B}
+.t5 th,.t5 td{border-color:#1B1B1B}
+
+/* Halaman utama: judul tiap artikel memakai gaya postingannya */
+.ti .daftar a[href="bela-negara"] .t{font-family:'Plus Jakarta Sans',Arial,sans-serif;font-weight:800;color:#A50E26}
+.ti .daftar a[href="hoaks"] .t{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;color:#C41E17;font-size:1.9rem}
+.ti .daftar a[href="pancasila"] .t{font-family:'Permanent Marker',cursive;font-weight:400;color:#1F2A44;font-size:1.5rem}
+.ti .daftar a[href="budaya"] .t{font-family:'Bowlby One',Impact,sans-serif;font-weight:400;text-transform:uppercase;color:#2B50AA;font-size:1.3rem;text-shadow:2px 2px 0 #FF6B35}
+.ti .daftar a[href="gotong-royong"] .t{font-family:'Old Standard TT',Georgia,serif;font-weight:700;color:#1B1B1B}
